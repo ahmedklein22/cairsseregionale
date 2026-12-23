@@ -14,6 +14,7 @@ class Query
     public static function connexion()
     {
         return new PDO('sqlite:/var/data/data.sqlite');
+
     }
 
 
