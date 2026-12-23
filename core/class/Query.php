@@ -13,7 +13,7 @@ class Query
      */
     public static function connexion()
     {
-        return new PDO('sqlite:' . dirname(__FILE__, 3) . '/data.sqlite');
+        return new PDO('sqlite:/var/data/data.sqlite');
     }
 
 
